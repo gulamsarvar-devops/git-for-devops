@@ -1,0 +1,21 @@
+ 2 git init                                                                                                        
+ 3 ls                                                                                                              
+   4 git status                                                                                                      
+   5 clear                                                                                                           
+   6 git status                                                                                                      
+   7 git status                                                                                                      
+   8 rm .\testing.py                                                                                                 
+   9 ls                                                                                                              
+  10 git status                                                                                                      
+  11 git restore testing.py                                                                                          
+  12 git status                                                                                                      
+  13 git commit -m "added testing files"                                                                             
+  14 rm .\testing.py                                                                                                 
+  15 ls                                                                                                              
+  16 git status                                                                                                      
+  17 git restore testing.py                                                                                          
+  18 ls                                                                                                              
+  19 git status                                                                                                      
+  20 git remote add origin https://github.com/gulamsarvar-devops/git-for-devops.git                                  
+  21 git remote -v                                                                                                   
+  22 git push origin master
